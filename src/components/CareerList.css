@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f4f9;
+}
+
+.career-container {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.career-heading {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #333;
+}
+
+.career-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.career-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  padding: 20px;
+  transition: transform 0.3s;
+}
+
+.career-card:hover {
+  transform: translateY(-5px);
+}
+
+.career-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.career-card h2 {
+  color: #222;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.description {
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.section {
+  margin-bottom: 10px;
+}
+
+.section ul,
+.section ol {
+  padding-left: 20px;
+  color: #444;
+  font-size: 0.95rem;
+}
+.bookmark, .bookmarked {
+  padding: 6px 12px;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  margin-top: 8px;
+  border-radius: 4px;
+}
+
+.bookmark {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.bookmarked {
+  background-color: gold;
+  color: white;
+}
+

@@ -1,0 +1,67 @@
+.resume-upload-container {
+  background: #f9fafb;
+  padding: 2rem;
+  border-radius: 1rem;
+  max-width: 600px;
+  margin: 2rem auto;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.resume-upload-container input[type="file"] {
+  margin-bottom: 1rem;
+}
+
+.resume-upload-container button {
+  padding: 0.5rem 1rem;
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.resume-upload-container button:disabled {
+  background-color: #c7d2fe;
+}
+
+.result-box {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: #e5e7eb;
+  border-radius: 0.5rem;
+  text-align: left;
+  white-space: pre-wrap;
+}
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  font-family: inherit;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  resize: vertical;
+}
+.match-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-top: 4px;
+  margin-left: 8px;
+  color: white;
+}
+
+.match-badge.high {
+  background-color: #4caf50;
+}
+
+.match-badge.medium {
+  background-color: #ff9800;
+}
+
+.match-badge.low {
+  background-color: #f44336;
+}
+
+

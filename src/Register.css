@@ -1,0 +1,68 @@
+.register-page {
+   background: linear-gradient(to right, #1a4a7a, #ffffff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.register-card {
+  background: white;
+  padding: 2.5rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  text-align: center;
+}
+
+.register-card h1.app-title {
+  margin-bottom: 1rem;
+  color: #1a73e8;
+  font-size: 1.75rem;
+  font-weight: bold;
+}
+
+.register-card h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.register-card input {
+  width: 100%;
+  padding: 10px;
+  margin: 0.6rem 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.register-card button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 1rem;
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.register-card button:hover {
+  background-color: #0c5fd8;
+}
+
+.redirect-text {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+.redirect-text a {
+  color: #1a73e8;
+  text-decoration: none;
+}
+.redirect-text a:hover {
+  text-decoration: underline;
+}
